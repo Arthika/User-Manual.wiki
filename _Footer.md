@@ -1,1 +1,2 @@
-Arthika Trading Solutions.                                            User Manual Wiki
+Arthika Trading Solutions
+User Manual Wiki
