@@ -1,4 +1,4 @@
-Welcome to the User-Manual wiki!
-## Platform Concepts
+Welcome to the User Manual wiki 
+
 
 
