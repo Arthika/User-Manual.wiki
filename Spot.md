@@ -7,4 +7,4 @@ The settlement price (or rate) is called spot price (or spot rate). A spot contr
 
 Spot positions (also called 'cash positions' or 'asset positions') can be easily cheked at Arthika's Trading platform GUI:
 
-[[images/gui_au_cash.png]]
+[[Images/gui_au_cash.png]]
