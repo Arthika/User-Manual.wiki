@@ -10,7 +10,7 @@ In Arthika's trading platform a 'single swap' conforms a unique foreign exchange
 
 Opened single-swaps can be easily checked at Arthka's Trading Platform GUI:
 
-[[images/gui_au_swap.png]]
+[[Images/gui_au_swap.png]]
 
 
 #### Example
