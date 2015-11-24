@@ -1,22 +1,27 @@
 Welcome to Arthika's API-REST wiki!
 
-### API-REST Overview:
+### Table Of Contents:
 
 [1. Platform concepts and data-model](https://github.com/Arthika/API-REST/wiki/Data-Model)    
-[2. Authentication](https://github.com/Arthika/API-REST/wiki/Authentication)    
-[3. Accounts and trading interfaces](https://github.com/Arthika/API-REST/wiki/Accounts-and-TIs)    
-[4. Pricing](https://github.com/Arthika/API-REST/wiki/Pricing)    
-[5. Order status](https://github.com/Arthika/API-REST/wiki/Orders)    
-[6. Trading](https://github.com/Arthika/API-REST/wiki/Trading)    
-[7. Position and accounting](https://github.com/Arthika/API-REST/wiki/Position-and-Accounting)    
+    
 
-### General API considerations
+### Platform Concepts
 
-* This API conforms a group of web-services that can be called according to a REST architecture by using JSON objects (for requests and replies).
-* Services can be requested in streaming mode and non-streaming (polling) mode.
-* Streaming services adheres to the chunked transfer encoding data transfer mechanism of HTTP 1.1.
-* Services are provided as a RESTful HTTP "POST" web services.
-* Requests (streaming/polling) are individually authenticated with a token obtained from the authentication process.
-* Low latency mechanism is provided to increase order execution probability and prevent unexpected results.
-* On streaming services, heartbeats (keep alive objects) are streamed when no information is sent during a time period.
-* To avoid high data rates on streaming services, the user can provide an 'interval' parameter to reduce the amount of traffic (mobile environments).
+Arthika's algorithm currency trading platform (called ACTP) allows any user operate in different trading markets  by using automated trading algorithms (trading strategies).
+
+Before trading in these markets, all users should undertand following main concepts used by the Arthika's trading platform (ACTP):
+
+[1. Prime broker account (PB Account)](https://github.com/Arthika/API-REST/wiki/PB-Account) : Account provided by a licensed brokerage where the trader deposits his funds (used for trading).    
+[2. Venue](https://github.com/Arthika/API-REST/wiki/Venue) : Trading system where orders from traders are matched (executed) and, therefore, traders obtain their profits or their loses.    
+[3. Trading interface (TI)](https://github.com/Arthika/API-REST/wiki/TI) : Communication channel (often called a FIX connection) between the venue and ACTP. Over these channels prices are sent from the venue to ACTP and orders are sent back from ACTP to the venue.    
+[4. Strategy (AU or Accounting Unit)](https://github.com/Arthika/API-REST/wiki/AU) : Algorithm or program developed by a trader which receives prices from ACTP and send orders to the ACPT (ACPT will route these prices and orders between the venues to/from the strategy).    
+[5. Equity pool (EP)](https://github.com/Arthika/API-REST/wiki/EP) : Set of strategies who shares equity and margin in order to operate in different markets.    
+[6. Trading concepts](https://github.com/Arthika/API-REST/wiki/Trading-Concepts) : [Assets](https://github.com/Arthika/API-REST/wiki/Asset), [securities](https://github.com/Arthika/API-REST/wiki/Security), [trades](https://github.com/Arthika/API-REST/wiki/Trade), [orders](https://github.com/Arthika/API-REST/wiki/Trade), [positions](https://github.com/Arthika/API-REST/wiki/Positions)...    
+    
+
+### Data Model
+
+Once previous trading concepts has been understood, the Arthika's data model is shown the following figure:
+    
+[[images/data_model_1.png]]    
+
