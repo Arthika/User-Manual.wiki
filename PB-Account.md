@@ -3,7 +3,7 @@
 Account provided by a licensed brokerage where the trader deposits his funds (used for trading).
 PB Accounts are tipically defined by the backoffice administrator through a backoffice GUI:
 
-[[images/gui_accounts.png]]
+[[Images/gui_accounts.png]]
 
 Each PB account is defined by some special parameters:
 
