@@ -23,5 +23,5 @@ Before trading in these markets, all users should undertand following main conce
 
 Once previous trading concepts has been understood, the Arthika's data model is shown the following figure:
     
-[[images/data_model_1.png]]    
+[[Images/data_model_1.png]]    
 
