@@ -1,9 +1,4 @@
-Welcome to Arthika's API-REST wiki!
-
-### Table Of Contents:
-
-[1. Platform concepts and data-model](https://github.com/Arthika/API-REST/wiki/Data-Model)    
-    
+Welcome to Arthika's Platform user guide wiki!
 
 ### Platform Concepts
 
@@ -24,4 +19,3 @@ Before trading in these markets, all users should undertand following main conce
 Once previous trading concepts has been understood, the Arthika's data model is shown the following figure:
     
 [[Images/data_model_1.png]]    
-
