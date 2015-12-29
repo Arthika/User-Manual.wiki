@@ -1,5 +1,3 @@
-## Orders and Trades
-
 Orders and trades are similar concepts to identify a buy/sell operation that a trader performs in a market.    
 
 An **order** is what a trader (or trading strategy) wants to do.
