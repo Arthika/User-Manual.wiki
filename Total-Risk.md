@@ -1,5 +1,3 @@
-## Total risk
-
 The total-risk is the sum of all [open positions](https://github.com/Arthika/API-REST/wiki/Open-Position) which includes a particular asset. Open positions in Forex can be of different types depending on the instruments configured in the [prime-broker account](https://github.com/Arthika/REST-API/wiki/PB-Account):
 
  * **Cash positions** : When the instruments used in the market are simple cash transfers ([SPOT market](https://github.com/Arthika/REST-API/wiki/Spot)). These positions are also referred as ['asset positions'](https://github.com/Arthika/REST-API/wiki/Spot).
