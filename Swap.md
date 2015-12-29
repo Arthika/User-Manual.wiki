@@ -1,4 +1,4 @@
-## Swap
+#### Swap
 
 A foreign exchange swap, forex swap, or FX swap, is a simultaneous purchase and sale of identical amounts of one currency for another with two different value dates (normally spot to forward)
 
@@ -13,4 +13,3 @@ Opened single-swaps can be easily checked at Arthka's Trading Platform GUI:
 [[Images/gui_au_swap.png]]
 
 
-#### Example
