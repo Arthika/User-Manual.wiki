@@ -1,14 +1,11 @@
 ## Assets
 
-An asset is a resource with economic value that an individual, corporation or country owns or controls with the expectation that it will provide future benefit.
-
+An asset is a resource with economic value that an individual, corporation or country owns or controls with the expectation that it will provide future benefit.   
 In foreign exchange markets (Forex), an asset is typically a currency: EUR (European currency), USD (American dollar), ...
-
-In equities markets an asset is typically a company stock: General Motors, ITT Corporation, ...
+In equities markets an asset is typically a company stock: General Motors, ITT Corporation, ...   
 ## Securities
 
-A security is a fungible, negotiable financial instrument that represents some type of financial value. The company or entity that issues the security is known as the issuer.
-
+A security is a fungible, negotiable financial instrument that represents some type of financial value. The company or entity that issues the security is known as the issuer.   
 In foreign exchange markets (Forex), a security is also called a 'pair' of two assets (currencies): EUR/USD, GBP/USD, ...
 
 In equities markets a security can be also considered a 'pair' between a company stock and a currency: ITT_Corporation/USD, Santander/EUR, ...
