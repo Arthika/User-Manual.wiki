@@ -6,7 +6,7 @@ If treasury style accounting method is chosen, marking to market is operated by 
 
 On a "treasury style" enabled account, margin is calculated at currency level, where total-risk shows the current used margin on each currency:
 
-[[images/gui_au_total_risk.png]]
+[[Images/gui_au_total_risk.png]]
 
 
 ## Example
