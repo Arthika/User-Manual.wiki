@@ -1,0 +1,1 @@
+Accounting Units are the basic components of the users' trading accounts. They are used to identify and track positions and P&L of individual trading strategies
