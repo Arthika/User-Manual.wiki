@@ -1,0 +1,3 @@
+When onboarded into Arthika Currency Trader platform, users are given an individual User Trading Account.
+
+An account is ...
