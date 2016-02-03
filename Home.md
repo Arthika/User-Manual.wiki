@@ -16,6 +16,8 @@ Before trading in these markets, users should become familiar with the platform 
 
 [5. Manual and Algorithmic Trading](https://github.com/Arthika/User-Manual/wiki/5.-Manual-and-Algorithmic-Trading)
 
+[6. Trader GUI](https://github.com/Arthika/User-Manual/wiki/6.-Trader-GUI)
+
 See as well the [REST API Reference documentation](https://github.com/Arthika/REST-API/wiki):  
 
 ### Repositories for API REST sample Code:   
