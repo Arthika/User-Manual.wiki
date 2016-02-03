@@ -4,7 +4,7 @@ Arthika's algorithm currency trading platform (called ACTP) allows traders opera
 
 Before trading in these markets, users should become familiar with the platform and understand the underlying basic concepts and data model.
 
-### I. ACT Primer:
+### Table of contents
 
 [1. User Account and Accounting Units](https://github.com/Arthika/User-Manual/wiki/1.-User-Account-and-Accounting-Units) 
 
@@ -16,6 +16,9 @@ Before trading in these markets, users should become familiar with the platform 
 
 [5. Manual and Algorithmic Trading](https://github.com/Arthika/User-Manual/wiki/5.-Manual-and-Algorithmic-Trading)
 
+Additional documentation is available on the following links:   
+* [REST-API References](https://github.com/Arthika/REST-API-Java-Examples):  
+* [REST-API Code repositories, how-to's and wrappers](https://github.com/Arthika/REST-API-Java-Examples):   
 
 ### II. Repositories for API REST sample Code:   
 #### Java
