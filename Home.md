@@ -17,7 +17,7 @@ Before trading in these markets, users should become familiar with the platform 
 [5. Manual and Algorithmic Trading](https://github.com/Arthika/User-Manual/wiki/5.-Manual-and-Algorithmic-Trading)
 
 
-### Code repositories for API REST Code examples and wrappers:
+### Repositories for API REST Code examples and wrappers:
 #### Java
 
 * [REST-API-Java-Examples](https://github.com/Arthika/REST-API-Java-Examples): This repository contains entry-level examples written in Java that illustrate the use of single commands such as setting up Streaming or Polling of Prices. 
