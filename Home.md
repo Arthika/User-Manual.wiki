@@ -18,7 +18,7 @@ Before trading in these markets, users should become familiar with the platform 
 
 See as well the [REST API Reference documentation](https://github.com/Arthika/REST-API/wiki):  
 
-### II. Repositories for API REST sample Code:   
+### Repositories for API REST sample Code:   
 #### Java
 
 * [REST-API-Java-Examples](https://github.com/Arthika/REST-API-Java-Examples): This repository contains entry-level examples written in Java that illustrate the use of single commands such as setting up Streaming or Polling of Prices. 
